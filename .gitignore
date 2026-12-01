@@ -1,0 +1,9 @@
+# CLion compiled binaries and build cache
+cmake-build-*/
+
+# Local CLion window layouts and user settings
+.idea/
+
+# Advent of Code puzzle inputs (keeps inputs private)
+*.txt
+!CMakeLists.txt
